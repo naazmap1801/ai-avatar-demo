@@ -1,0 +1,9 @@
+{
+  "name": "openai-realtime-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ws": "^8.13.0"
+  }
+}
